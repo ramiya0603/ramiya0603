@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I am Ramiya Rajamohan
+Aspiring Cloud Data Engineer and  GenAI Agentic AI Engineer with hands-on AWS projects in GenAI and data
+engineering.
 
-<!--
-**ramiya0603/ramiya0603** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- RAG System on Amazon Bedrock:
+https://github.com/ramiya0603/rag-bedrock-langchain-sagemaker
+- ACID Data Lake with Athena &amp; Iceberg:
+https://github.com/ramiya0603/athena-iceberg-acid-datalake
+- Customer Churn Data Strategy on AWS:
+https://github.com/ramiya0603/aws-customer-churn-data-strategy
+Connect with me on LinkedIn:
+https://www.linkedin.com/in/ramiya-rajamohan-38693429a
