@@ -9,6 +9,8 @@ https://github.com/ramiya0603/rag-bedrock-langchain-sagemaker
 https://github.com/ramiya0603/athena-iceberg-acid-datalake
 - Customer Churn Data Strategy on AWS:
 https://github.com/ramiya0603/aws-customer-churn-data-strategy
+- Incremental ETL operation from Glue to Redshift
+https://github.com/ramiya0603/Incremental-ETL-operation-from-Glue-to-Redshift
 
 Connect with me on LinkedIn:
 https://www.linkedin.com/in/ramiya-rajamohan-38693429a
