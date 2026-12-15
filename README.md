@@ -1,5 +1,5 @@
 # Hi, I am Ramiya Rajamohan
-Aspiring Cloud Data Engineer and  GenAI Agentic AI Engineer with hands-on AWS projects in GenAI and data
+Aspiring Cloud Data Engineer and  Gen AI /Agentic AI Engineer with hands-on AWS projects in GenAI and data
 engineering.
 
 ## Featured projects
